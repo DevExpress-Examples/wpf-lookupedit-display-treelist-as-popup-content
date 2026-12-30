@@ -7,8 +7,8 @@ Namespace CustomTreeViewComboBox
         Inherits Window
 
         Public Sub New()
-            InitializeComponent()
-            lookUpEdit.ItemsSource = GetStaff()
+            Me.InitializeComponent()
+            Me.lookUpEdit.ItemsSource = GetStaff()
         End Sub
     End Class
 

@@ -1,8 +1,3 @@
-Imports System
-Imports System.Collections.Generic
-Imports System.Configuration
-Imports System.Data
-Imports System.Linq
 Imports System.Windows
 Imports DevExpress.Xpf.Core
 
@@ -16,7 +11,7 @@ Namespace CustomTreeViewComboBox
 
         Protected Overrides Sub OnStartup(ByVal e As StartupEventArgs)
             MyBase.OnStartup(e)
-            ThemeManager.ApplicationThemeName = "Office2007Blue"
+            ApplicationThemeHelper.ApplicationThemeName = "Office2007Blue"
         End Sub
     End Class
 End Namespace
